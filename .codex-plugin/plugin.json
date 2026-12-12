@@ -1,0 +1,24 @@
+{
+  "name": "deep-scout-researcher",
+  "version": "0.1.0",
+  "description": "Autonomous deep research from Codex via MCP",
+  "author": {
+    "name": "Devendra Singh Rajpurohit",
+    "url": "https://github.com/dsrdevendra/deep-scout-researcher"
+  },
+  "homepage": "https://github.com/dsrdevendra/deep-scout-researcher",
+  "repository": "https://github.com/dsrdevendra/deep-scout-researcher",
+  "keywords": [
+    "mcp",
+    "codex"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Deep Scout Researcher",
+    "shortDescription": "Autonomous deep research from Codex via MCP",
+    "longDescription": "An autonomous agent that conducts deep research on any data using any LLM providers.",
+    "category": "Research",
+    "websiteURL": "https://github.com/dsrdevendra/deep-scout-researcher"
+  },
+  "skills": "./skills/"
+}

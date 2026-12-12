@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "deep-scout-researcher": {
+      "command": "uvx",
+      "args": [
+        "deep-scout-researcher"
+      ]
+    }
+  }
+}
